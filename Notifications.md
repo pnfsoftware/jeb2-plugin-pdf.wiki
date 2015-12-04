@@ -14,7 +14,7 @@ Stream|Corruption|Unable to parse [Stream %s]/Length: expected number|/Length is
 Stream|Corruption|Unable to parse [Stream %s]/Filter: expected name or array|/Filter is not name or array
 Stream|Corruption|Unable to parse [Stream %s]/DecodeParms: expected array|/DecodeParms is not an array whereas several filters are defined
 Stream|Corruption|Unable to parse [Stream %s]/DecodeParms: expected dictionary or null|/DecodeParms incorrect value
-Stream|Unsupported|Unable to parse [Stream %s]%s: not supported filter|Filter is not supported (almost all are supported in JEB2 as for PDF 1.7
+Stream|Unsupported|Unable to parse [Stream %s]%s: not supported filter|Filter is not supported (almost all are supported in JEB2 as for PDF 1.7)
 Stream|Unsupported|External Stream data is not implemented|Stream is filtered in an external file [Not supported]
 Stream|Unsupported|Encrypted|Decrypter can not process stream
 Stream|PotentialHarmful|Decoded stream is %d Mb|Huge stream after uncompressing
